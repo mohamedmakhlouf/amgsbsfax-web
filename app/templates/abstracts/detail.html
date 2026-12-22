@@ -125,7 +125,7 @@
       {% if abstract.pptx_url %}
       <a href="{{ abstract.pptx_url }}" target="_blank" class="file-btn ppt">
         <span class="fb-icon">📊</span>
-        <div class="fb-text">Télécharger PPT<small>Présentation slides</small></div>
+        <div class="fb-text">{% if abstract.pptx_url.lower().endswith('.pdf') %}Télécharger PDF<small>Document PDF</small>{% else %}Télécharger PPT<small>Présentation slides</small>{% endif %}</div>
       </a>
       {% endif %}
     </div>

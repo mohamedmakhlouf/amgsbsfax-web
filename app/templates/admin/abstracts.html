@@ -58,7 +58,7 @@
           {% else %}—{% endif %}
         </td>
         <td style="font-size:12px">
-          {% if a.pptx_url %}<a href="{{ a.pptx_url }}" target="_blank">📊 PPT</a><br>{% endif %}
+          {% if a.pptx_url %}<a href="{{ a.pptx_url }}" target="_blank">{% if a.pptx_url.lower().endswith('.pdf') %}📄 PDF{% else %}📊 PPT{% endif %}</a><br>{% endif %}
           {% if a.pdf_url %}<a href="{{ a.pdf_url }}" target="_blank">📑 PDF</a>{% endif %}
           {% if not a.pptx_url and not a.pdf_url %}—{% endif %}
         </td>

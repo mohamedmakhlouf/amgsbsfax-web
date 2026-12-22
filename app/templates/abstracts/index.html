@@ -140,7 +140,7 @@
         {% if ab.pdf_url or ab.pptx_url %}
         <div class="ac-footer">
           {% if ab.pdf_url %}<a href="{{ ab.pdf_url }}" target="_blank" class="ac-file-btn pdf" onclick="event.stopPropagation()">📄 PDF</a>{% endif %}
-          {% if ab.pptx_url %}<a href="{{ ab.pptx_url }}" target="_blank" class="ac-file-btn ppt" onclick="event.stopPropagation()">📊 PPT</a>{% endif %}
+          {% if ab.pptx_url %}<a href="{{ ab.pptx_url }}" target="_blank" class="ac-file-btn ppt" onclick="event.stopPropagation()">{% if ab.pptx_url.lower().endswith('.pdf') %}📄 PDF{% else %}📊 PPT{% endif %}</a>{% endif %}
         </div>
         {% endif %}
       </a>
@@ -189,7 +189,7 @@
         {% if ab.pdf_url or ab.pptx_url %}
         <div class="ar-files">
           {% if ab.pdf_url %}<a href="{{ ab.pdf_url }}" target="_blank" class="ac-file-btn pdf" onclick="event.stopPropagation()">📄 PDF</a>{% endif %}
-          {% if ab.pptx_url %}<a href="{{ ab.pptx_url }}" target="_blank" class="ac-file-btn ppt" onclick="event.stopPropagation()">📊 PPT</a>{% endif %}
+          {% if ab.pptx_url %}<a href="{{ ab.pptx_url }}" target="_blank" class="ac-file-btn ppt" onclick="event.stopPropagation()">{% if ab.pptx_url.lower().endswith('.pdf') %}📄 PDF{% else %}📊 PPT{% endif %}</a>{% endif %}
         </div>
         {% endif %}
       </div>
